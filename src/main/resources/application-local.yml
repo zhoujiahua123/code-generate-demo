@@ -1,0 +1,49 @@
+spring:
+  application:
+    name: code-generate-backend
+  # mysql
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/code_generate
+    username: root
+    password: 1310962415z
+
+server:
+  port: 8123
+  servlet:
+    context-path: /api
+
+# AI
+langchain4j:
+  open-ai:
+    chat-model:
+      base-url: https://api.deepseek.com
+      api-key: sk-d8935c9512d54f94ba7dc8d3c16974b0
+      model-name: deepseek-flash
+      strict-json-schema: true
+      response-format: json_object
+      max-tokens: 8192
+      max-retries: 2
+      log-requests: true
+      log-responses: true
+    streaming-chat-model:
+      base-url: https://api.deepseek.com
+      api-key: sk-d8935c9512d54f94ba7dc8d3c16974b0
+      model-name: deepseek-flash
+      max-tokens: 8192
+      max-retries: 2
+      log-requests: true
+      log-responses: true
+
+
+# springdoc-openapi
+springdoc:
+  group-configs:
+    - group: 'default'
+      packages-to-scan: org.example.code_generate.controller
+
+# knife4j
+knife4j:
+  enable: true
+  setting:
+    language: zh_cn

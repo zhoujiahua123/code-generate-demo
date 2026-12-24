@@ -8,7 +8,7 @@ import com.mybatisflex.spring.service.impl.ServiceImpl;
 import jakarta.servlet.http.HttpServletRequest;
 import org.example.code_generate.exception.BusinessException;
 import org.example.code_generate.exception.ErrorCode;
-import org.example.code_generate.model.UserRoleEnum;
+import org.example.code_generate.model.enums.UserRoleEnum;
 import org.example.code_generate.model.dto.user.UserQueryRequest;
 import org.example.code_generate.model.entity.User;
 import org.example.code_generate.mapper.UserMapper;

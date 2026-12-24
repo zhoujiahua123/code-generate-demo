@@ -8,7 +8,7 @@ import org.aspectj.lang.annotation.Aspect;
 import org.example.code_generate.annotation.AuthCheck;
 import org.example.code_generate.exception.BusinessException;
 import org.example.code_generate.exception.ErrorCode;
-import org.example.code_generate.model.UserRoleEnum;
+import org.example.code_generate.model.enums.UserRoleEnum;
 import org.example.code_generate.model.entity.User;
 import org.example.code_generate.service.UserService;
 import org.springframework.stereotype.Component;

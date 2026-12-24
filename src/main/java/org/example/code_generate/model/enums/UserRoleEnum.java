@@ -1,4 +1,4 @@
-package org.example.code_generate.model;
+package org.example.code_generate.model.enums;
 
 import cn.hutool.core.util.ObjUtil;
 import lombok.Getter;

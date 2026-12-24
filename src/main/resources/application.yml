@@ -1,6 +1,8 @@
 spring:
   application:
     name: code-generate-backend
+  profiles:
+    active: local
   # mysql
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
@@ -12,6 +14,17 @@ server:
   port: 8123
   servlet:
     context-path: /api
+
+# AI
+langchain4j:
+  open-ai:
+    chat-model:
+      base-url: https://api.deepseek.com
+      api-key: <Your API Key>
+      model-name: deepseek-flash
+      log-requests: true
+      log-responses: true
+
 
 # springdoc-openapi
 springdoc:
